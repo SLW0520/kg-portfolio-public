@@ -1,0 +1,15 @@
+{
+  "keyword": "设备",
+  "nodeTypes": ["equipment", "knowledge"],
+  "filters": [
+    {
+      "field": "status",
+      "operator": "EQUALS",
+      "value": "ACTIVE"
+    }
+  ],
+  "page": 1,
+  "size": 20,
+  "sortBy": "updatedAt",
+  "sortDirection": "DESC"
+}
